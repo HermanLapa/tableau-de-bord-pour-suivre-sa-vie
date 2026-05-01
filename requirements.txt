@@ -1,6 +1,6 @@
-streamlit
-pandas
-numpy
-plotly
-streamlit-option-menu
-bcryptS
+streamlit==1.33.0
+pandas==2.2.2
+plotly==5.22.0
+bcrypt==4.1.2
+streamlit-option-menu==0.3.6
+streamlit-cookies-manager==0.2.0
